@@ -7,7 +7,7 @@ This is a Monorepo project in development. The application will be a contact man
 $ npm i
 
 # 2. Build required packages
-$ npm build
+$ npm run build
 
 # 3. Run all projects 'dev' task to start development servers
 $ turbo run dev

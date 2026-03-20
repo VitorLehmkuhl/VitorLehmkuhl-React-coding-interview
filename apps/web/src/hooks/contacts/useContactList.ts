@@ -20,6 +20,10 @@ export function useContactList(pageSize = 20): ContactListResult {
   });
 
   const fetchNextPage = async () => {
+    if (state.contacts.totalCount === state.contacts?.data.length){
+      state.hasMore = false; 
+    }
+
     if (!state.fetching && state.hasMore) {
       const nextPage = state.currentPage + 1;
 
